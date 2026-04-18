@@ -2,5 +2,6 @@ output/
 output/
 yolov8m.pt
 input_video.mp4
+annotated_output.mp4
 *.pt
 *.npy

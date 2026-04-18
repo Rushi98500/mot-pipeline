@@ -31,7 +31,7 @@ mot-pipeline/
 ├── requirements.txt        # Python dependencies
 ├── README.md               # This file
 └── output/
-├── annotated_output.mp4    # Output video with bounding boxes and IDs
+├── annotated_output.mp4    # [Download annotated output video (Google Drive)](https://drive.google.com/file/d/1lDOe5rtTWr6-06WXmNRiDjROYL5uWJ-7/view?usp=sharing)
 ├── count_over_time.npy     # Active track count per frame
 ├── trails.npy              # Trail points per track ID
 ├── heatmap.png             # Spatial movement heatmap
@@ -152,6 +152,20 @@ open output/annotated_output.mp4
 open output/heatmap.png
 open output/count_plot.png
 ```
+
+---
+
+## Output Demo
+
+### Annotated Output Video
+[![Watch the annotated output](https://img.shields.io/badge/Google%20Drive-Watch%20Annotated%20Video-blue?logo=googledrive)](https://drive.google.com/file/d/1lDOe5rtTWr6-06WXmNRiDjROYL5uWJ-7/view?usp=sharing)
+
+> Click the badge above to watch the full annotated output video with bounding boxes, persistent IDs, and trajectory trails.
+
+- **Total frames:** 2,999
+- **Duration:** ~100 seconds
+- **Unique IDs assigned:** 81
+- **Tracker:** ByteTrack + YOLOv8m
 
 ---
 

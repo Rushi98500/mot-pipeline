@@ -1,1 +1,6 @@
 output/
+output/
+yolov8m.pt
+input_video.mp4
+*.pt
+*.npy
